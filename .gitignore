@@ -1,7 +1,6 @@
-node_modules/
-.env
+.venv_whatsapp_saas/
 venv/
 __pycache__/
-*.log
-dist/
-build/
+*.pyc
+.env
+node_modules/
